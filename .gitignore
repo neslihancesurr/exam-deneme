@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual Environments and Environment Variables
+.env
+.venv
+env/
+venv/
+
+# IDEs and editors
+.idea/  # JetBrains/PyCharm
+.vscode/ # VS Code
+
+# Testing and Coverage
+htmlcov/
+.tox/
+.pytest_cache/
